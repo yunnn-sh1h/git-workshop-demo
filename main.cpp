@@ -1,10 +1,11 @@
-# include <iostream>
+#include <iostream>
 
-int subtract(int a, int b) {
-    return a - b;
+int multiply(int a, int b) {
+    return a * b;
 }
 
 int main() {
-    std::cout << subtract(10, 5) << std::endl;
+    std::cout << "哇哈哈哈哈哈" << std::endl;
+    std::cout << "5 * 6 = " << multiply(5, 6) << std::endl;
     return 0;
 }
